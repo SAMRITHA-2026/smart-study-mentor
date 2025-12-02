@@ -1,0 +1,4 @@
+PS E:\smart_study_mentor> pip install -r requirements.txt
+PS E:\smart_study_mentor> setx GEMINI_API_KEY "YOUR_API_KEY_HERE"
+PS E:\smart_study_mentor> $env:GEMINI_API_KEY="YOUR_API_KEY_HERE"
+PS E:\smart_study_mentor> streamlit run app.py
